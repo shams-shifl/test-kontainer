@@ -1,0 +1,40 @@
+:root {
+  // Typography
+  --text-font-family: 'Inter', sans-serif;
+  --text-weight-regular: 400;
+  --text-weight-medium: 500;
+
+  // Spacing / radius
+  --radius-default: 4px;
+  --spacing-padding-action-tight: 4px;
+  --spacing-padding-action-null: 0px;
+
+  // Input colors
+  --color-input-border-rest: #cbd5e1;
+  --color-input-border-hover: #94a3b8;
+  --color-input-border-focus: #0284c7;
+  --color-input-border-disabled: rgba(0, 0, 0, 0.12);
+
+  --color-input-bg-rest: #ffffff;
+  --color-input-bg-hover: #ffffff;
+  --color-input-bg-disabled: rgba(0, 0, 0, 0.06);
+
+  --color-input-checked-bg: #0284c7;
+  --color-input-checked-bg-hover: #0369a1;
+  --color-input-checked-bg-disabled: rgba(0, 0, 0, 0.12);
+
+  --color-input-icon-disabled: rgba(0, 0, 0, 0.26);
+
+  --color-input-text-value-rest: #0f172a;
+  --color-input-text-value-disabled: rgba(0, 0, 0, 0.36);
+
+  --color-input-text-caption-rest: #475569;
+  --color-input-text-caption-disabled: rgba(0, 0, 0, 0.36);
+
+  --color-input-focus-ring: #0284c7;
+
+  // Badge / trailing
+  --pigment-primary-50: #f0f9ff;
+  --pigment-primary-100: #e1f4ff;
+  --pigment-primary-800: #1a6d9e;
+}
